@@ -1,52 +1,70 @@
-# LALIT ADITYA
-### AI ENGINEER | RESEARCHER
+<!-- ============================= -->
+<!-- 00 / IDENTITY -->
+<!-- ============================= -->
 
-> Building intelligent systems through research, experimentation and engineering.
+<div align="center">
 
-**ENGINEERING** / **EXPERIMENTATION** / **RESEARCH**
+<img src="https://capsule-render.vercel.app/api?type=rect&height=180&color=gradient&customColorList=12,14,20,24&text=LALIT%20ADITYA&fontSize=48&fontColor=ffffff&fontAlignY=40&desc=AI%20ENGINEER%20%7C%20RESEARCHER&descSize=18&descAlignY=65&animation=fadeIn" width="100%"/>
+
+### <img src="https://img.shields.io/badge/ENGINEERING-E98242?style=flat-square"/> <img src="https://img.shields.io/badge/EXPERIMENTATION-8B78D6?style=flat-square"/> <img src="https://img.shields.io/badge/RESEARCH-4C9CA6?style=flat-square"/>
+
+*Building intelligent systems through research, experimentation and engineering.*
+
+</div>
 
 ---
 
-## 00 / IDENTITY
+## 🧭 00 / IDENTITY
 
-```text
-ENGINEERING NOTEBOOK                         VOL. 001
-----------------------------------------------------
-NAME        : LALIT ADITYA
-ROLE        : AI ENGINEER | RESEARCHER
-DOMAIN      : ARTIFICIAL INTELLIGENCE
-INTERESTS   : ML / DL / GENAI / NLP
-DIRECTION   : RESEARCH TO PRODUCTION
-----------------------------------------------------
+```yaml
+name: Lalit Aditya
+role: AI Engineer | Researcher
+domain: Artificial Intelligence
+interests:
+  - Machine Learning
+  - Deep Learning
+  - Generative AI
+  - Natural Language Processing
+  - Multi-Agent Systems
+direction: Research to Production
 ```
 
-## 01 / THE ENGINEER
+---
 
-```bash
-$ whoami
-```
+## 👨‍💻 01 / THE ENGINEER
+
+### `$ whoami`
 
 Hey, I'm **Lalit Aditya** — an **AI Engineer | Researcher** interested in building intelligent systems and exploring the science behind them.
 
 I work at the intersection of applied machine learning, deep learning and Generative AI, with a strong interest in turning research ideas into practical engineering solutions.
 
-### `$ what_i_do`
+### ⚡ What I Do
 
-- Build machine learning and deep learning systems.
-- Experiment with LLMs, RAG and multi-agent architectures.
-- Explore NLP, graph analytics and explainable AI.
-- Develop research-driven solutions to real-world problems.
+- 🧠 Build machine learning and deep learning systems.
+- 🤖 Experiment with LLMs, RAG and multi-agent architectures.
+- 🔬 Explore NLP, graph analytics and explainable AI.
+- 🚀 Develop research-driven solutions to real-world problems.
 
-### `$ current_focus`
+### 🎯 Current Focus
 
-`Applied AI` · `Generative AI` · `Deep Learning` · `NLP` · `Multi-Agent Systems` · `AI Research`
+![Applied AI](https://img.shields.io/badge/Applied_AI-E98242?style=for-the-badge)
+![GenAI](https://img.shields.io/badge/Generative_AI-8B78D6?style=for-the-badge)
+![Deep Learning](https://img.shields.io/badge/Deep_Learning-4C9CA6?style=for-the-badge)
+![NLP](https://img.shields.io/badge/NLP-83A878?style=for-the-badge)
+![Multi Agent](https://img.shields.io/badge/Multi--Agent_Systems-D68B9B?style=for-the-badge)
 
-### `$ philosophy`
+### 💡 Engineering Philosophy
 
-I believe good AI engineering starts with understanding the problem, questioning existing approaches, and building solutions backed by experimentation.
+> Understand the problem. Research the possibilities. Design with purpose. Build with precision. Deploy with impact.
 
-**STATUS:** Always learning. Always building.
+<div align="center">
+
+**🟢 STATUS: ALWAYS LEARNING · ALWAYS BUILDING**
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Lxlit12)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lalit-aditya-48ab6a286/)
+
+</div>
 
 ---
-
-[GitHub](https://github.com/Lxlit12) · [LinkedIn](https://www.linkedin.com/in/lalit-aditya-48ab6a286/)
